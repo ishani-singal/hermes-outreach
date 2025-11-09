@@ -1,0 +1,5 @@
+creds/*.json
+tokens/
+*.pyc
+__pycache__/
+.env
